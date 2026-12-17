@@ -1,0 +1,7 @@
+{
+  "app": {
+    "products": [
+      { "name": "default", "compatibleSdkVersion": "6.0.0(20)", "compileSdkVersion": "6.0.0(20)", "runtimeOS": "HarmonyOS" }
+    ]
+  }
+}

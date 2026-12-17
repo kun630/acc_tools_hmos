@@ -1,0 +1,37 @@
+{
+  "sdk_path": "/Applications/DevEco-Studio.app/Contents/sdk",
+  "hdc_path": "/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/hdc",
+  "device": null,
+  "bundle": null,
+  "ability": null,
+  "density": null,
+  "min_touch_target_vp": 48,
+  "labels": {
+    "play": "Play",
+    "pause": "Pause",
+    "back": "Back",
+    "close": "Close",
+    "search": "Search"
+  },
+  "label_pairs": {
+    "isPlaying": {"true": "Pause", "false": "Play"},
+    "expanded": {"true": "Collapse", "false": "Expand"}
+  },
+  "explicit_labels": {
+    "entry/src/main/ets/pages/Index.ets:93": "Agree to user agreement"
+  },
+  "contracts_path": ".a11y-audit/contracts.json",
+  "severity_overrides": {
+    "A11Y-NAME-009": "serious"
+  },
+  "disabled_rules": [],
+  "waivers": [
+    {
+      "rule": "A11Y-NAME-008",
+      "file": "Index.ets",
+      "line": 12,
+      "reason": "Example: copy is generated server-side in the user's locale and manually confirmed"
+    }
+  ],
+  "build_cmd": "hvigorw assembleHap --mode module -p product=default -p buildMode=debug --no-daemon"
+}

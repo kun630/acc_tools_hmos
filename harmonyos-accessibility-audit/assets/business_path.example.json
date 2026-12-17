@@ -1,0 +1,50 @@
+{
+  "name": "Play on Home and open Settings",
+  "description": "Launch the app, tap Play, tap Settings at top right to enter Settings, then turn on the Notifications switch",
+  "steps": [
+    {
+      "action": "click",
+      "target": {"text": "Play"},
+      "note": "Tap the Play button on Home",
+      "page": "Home",
+      "label": "home_playing",
+      "expect": "Play button switches to Pause state",
+      "wait_after": 1.5
+    },
+    {
+      "action": "wait",
+      "seconds": 1.0,
+      "note": "Wait for playback state to settle"
+    },
+    {
+      "action": "click",
+      "target": {"text": "Settings", "type": "Button"},
+      "note": "Tap Settings at top right to enter the Settings page",
+      "page": "Settings",
+      "wait_after": 2.5
+    },
+    {
+      "action": "click",
+      "target": {"key": "notification_switch"},
+      "note": "Tap the Notifications switch",
+      "page": "Settings",
+      "label": "settings_notifications_on",
+      "expect": "Switch turns on and announces the on state",
+      "wait_after": 1.0
+    },
+    {
+      "action": "swipe",
+      "direction": "up",
+      "speed": 600,
+      "note": "Swipe up to view content at the bottom of Settings",
+      "page": "Settings",
+      "wait_after": 1.0
+    },
+    {
+      "action": "back",
+      "note": "Go back to Home",
+      "page": "Home",
+      "wait_after": 1.5
+    }
+  ]
+}

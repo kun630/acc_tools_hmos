@@ -1,0 +1,6 @@
+{
+  "module": {
+    "name": "entry", "type": "entry", "mainElement": "EntryAbility",
+    "abilities": [ { "name": "EntryAbility", "srcEntry": "./cangjie/main_ability.cj" } ]
+  }
+}

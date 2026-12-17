@@ -1,0 +1,29 @@
+{
+  "overrides": [
+    {
+      "id": "C-0004",
+      "status": "confirmed",
+      "intent": "Messages entry card (button)",
+      "trigger_path": ["Launch the app", "Open Home", "Tap the \"Messages\" card"],
+      "obligations": [
+        {"facet": "name", "expect": {"type": "literal", "value": "Messages, 3 unread"}, "basis": "Product confirmed"},
+        {"facet": "role", "expect": "button"}
+      ],
+      "notes": ["The whole card is one button focus stop; inner text is not focused separately"]
+    },
+    {
+      "match": {"file": "Index.ets", "component": "Image", "label_hint": "ic_check", "line": 93},
+      "status": "confirmed",
+      "obligations": [
+        {"facet": "name", "expect": {"type": "literal", "value": "Agree to user agreement"}, "basis": "Business confirmed"}
+      ]
+    },
+    {
+      "match": {"file": "Index.ets", "component": "Image", "label_hint": "banner"},
+      "status": "confirmed",
+      "obligations": [
+        {"facet": "name", "expect": {"type": "literal_or_dynamic", "value": null}, "required": false, "basis": "Promo banner is purely decorative; plan to set accessibilityLevel('no')"}
+      ]
+    }
+  ]
+}
